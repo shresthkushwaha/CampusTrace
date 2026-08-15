@@ -7,7 +7,8 @@ const Login = () => {
     return (
         <div className="min-h-screen bg-white flex items-center justify-center p-4">
             <div className="max-w-md w-full">
-                <div className="text-center mb-8">
+                <div className="text-center mb-8 flex flex-col items-center">
+                    <img src="/logo.png" alt="CampusTrace Logo" className="w-16 h-16 mb-4 object-contain" />
                     <h1 className="text-4xl font-bold text-black mb-2">CampusTrace</h1>
                     <p className="text-gray-600">Report campus issues at VIT Vellore</p>
                 </div>

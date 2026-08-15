@@ -4,6 +4,7 @@ import { AuthProvider } from './AuthContext';
 import ProtectedRoute from './components/ProtectedRoute';
 import AdminRoute from './components/AdminRoute';
 
+const Landing = lazy(() => import('./pages/Landing'));
 const Login = lazy(() => import('./pages/Login'));
 const Home = lazy(() => import('./pages/Home'));
 const Admin = lazy(() => import('./pages/Admin'));
@@ -20,9 +21,19 @@ function App() {
                     }
                 >
                     <Routes>
+                        <Route path="/" element={<Landing />} />
+                        <Route path="/landing" element={<Landing />} />
                         <Route path="/login" element={<Login />} />
                         <Route
-                            path="/"
+                            path="/app"
+                            element={
+                                <ProtectedRoute>
+                                    <Home />
+                                </ProtectedRoute>
+                            }
+                        />
+                        <Route
+                            path="/map"
                             element={
                                 <ProtectedRoute>
                                     <Home />

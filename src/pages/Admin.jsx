@@ -100,11 +100,12 @@ const Admin = () => {
                 <div className="p-4 md:p-6 border-b border-gray-200">
                     <div className="flex items-center justify-between mb-4">
                         <Link
-                            to="/"
-                            className="p-2 hover:bg-gray-100 rounded transition-colors"
-                            title="Back to Home"
+                            to="/app"
+                            className="p-2 hover:bg-gray-100 rounded transition-colors flex items-center gap-1 text-sm font-medium text-slate-700"
+                            title="Back to Map"
                         >
                             <ArrowLeft size={20} />
+                            <span className="hidden sm:inline">Map</span>
                         </Link>
                         <div className="flex items-center gap-2">
                             <div className="text-right text-xs hidden md:block">
